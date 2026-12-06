@@ -1,0 +1,8 @@
+{
+  "appId": "com.masrofati.app",
+  "appName": "مصروفاتي",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
